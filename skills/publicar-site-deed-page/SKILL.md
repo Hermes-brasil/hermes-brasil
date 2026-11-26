@@ -122,3 +122,7 @@ O deed.page guarda só o SHA-256 do token: token perdido não é recuperável (o
 Deu certo quando: (1) o usuário viu a prévia e disse "sim"; (2) `curl` na URL devolve `200`; (3) `~/.config/deed-page/token` existe com modo `600` e o token não apareceu em nenhuma saída.
 
 Validado em 2026-11-20 contra a API pública do deed.page (publicar → 200, apagar → 404).
+
+## Manutenção
+
+Esta é uma skill de terceiro, mantida pela equipe do deed.page (Avatar 8 LLC), e não pelo Hermes Brasil. O repositório canônico é https://github.com/f-o-x11/deed-page-skill (em inglês). Se a API de publicação mudar, a versão atualizada sai primeiro lá; em caso de diferença, siga o repositório canônico e a documentação em https://deed.page/llms.txt.
