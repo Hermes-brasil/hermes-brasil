@@ -1,6 +1,6 @@
 ---
 name: anti-ai-slop
-description: Protocolo de revisão editorial para eliminar AI slop em textos PT-BR e EN. Use em toda peça escrita antes da entrega final — léxico, estrutura, tom, semântica, self-check e variações por canal.
+description: Protocolo de revisão editorial contra AI slop em textos PT-BR e EN. Use em toda peça escrita antes da entrega: léxico, estrutura, tom, semântica e self-check.
 version: 1.0.0
 license: MIT
 metadata:
