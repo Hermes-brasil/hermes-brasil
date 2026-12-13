@@ -37,6 +37,7 @@ hermes-brasil/
 │   ├── profiles-e-kanban.md                → Multi-agente com profiles
 │   ├── mcp-no-hermes.md                    → Servidores MCP: catálogo, instalação e pitfalls
 │   ├── testando-skills-localmente.md       → Validação antes do Pull Request
+│   ├── verificando-skills-com-lintlang.md  → Análise estática de skills
 │   ├── autoria-de-skills.md                → Escrever skills que o agente realmente carrega
 │   ├── chrome-windows-cdp-wsl.md           → Chrome do Windows no Hermes/WSL via CDP
 │   ├── primeiro-agente.md                  → Criando seu primeiro agente (passo a passo)
@@ -94,7 +95,7 @@ Nenhum desses projetos é mantido por nós — estão listados porque quem chega
 3. Adicione sua skill/guia/integração (veja [CONTRIBUTING.md](./CONTRIBUTING.md))
 4. Abra um **Pull Request**
 
-Antes do PR, siga o guia de [teste local de skills](./guides/testando-skills-localmente.md).
+Antes do PR, siga o guia de [teste local de skills](./guides/testando-skills-localmente.md). Para uma análise estática complementar, veja [Verificando skills com LintLang](./guides/verificando-skills-com-lintlang.md).
 
 ### Padrão de skill (SKILL.md)
 
