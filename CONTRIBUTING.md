@@ -34,6 +34,19 @@ Obrigado por contribuir com a comunidade brasileira de Hermes Agent! 🎉
 - Documentação clara
 - Sem segredos/credenciais no código
 
+## Ferramentas de terceiros e divulgação
+
+- Guias sobre ferramentas externas (plugins, linters, CLIs, serviços) devem dizer **dentro do próprio guia** quem mantém a ferramenta, na primeira menção. Divulgação apenas no corpo do PR não conta — quem lê o guia precisa saber.
+- No máximo dois links para o repositório/site do fornecedor. O guia precisa explicar o que a ferramenta faz, como instalar, o que foi executado de verdade (versão) e quais são os limites — inclusive o que ela **não** verifica.
+- Sem chamada promocional, preço, cupom ou "melhor ferramenta". Se o conteúdo só faz sentido depois de contratar algo pago, não entra.
+- Guias de fornecedor vão para `guides/` (nunca para `skills/`) e não recebem destaque no topo do README.
+
+## Contribuições geradas por agentes
+
+- PRs escritos por agentes são aceitos, desde que haja um **humano responsável declarado** no corpo do PR (nome + @ do GitHub) e o exemplo tenha sido executado de fato.
+- O responsável humano acompanha a revisão e responde por correções depois do merge.
+- PRs automáticos repetidos, sem uso real relatado, podem ser fechados sem revisão.
+
 ## Código de conduta
 
 - Seja respeitoso
