@@ -1,5 +1,7 @@
 # Verificando skills com LintLang
 
+> A Hermes Labs mantém o LintLang e contribuiu com este guia.
+
 O LintLang faz uma análise estática local de instruções e definições de ferramentas. Neste guia, vamos detectar uma diferença entre o nome de uma skill e o nome da pasta, corrigir o exemplo e verificar a pasta `skills/`. A ferramenta é um complemento ao [teste da skill no Hermes](testando-skills-localmente.md): ela não executa a skill nem garante que o agente escolherá ou seguirá suas instruções.
 
 ## 1. Prepare um ambiente de teste
@@ -70,4 +72,3 @@ Continue com [Testando skills antes do Pull Request](testando-skills-localmente.
 ## Referências
 
 - [LintLang: instalação e uso](https://github.com/hermes-labs-ai/lintlang)
-- [Integração com Hermes Agent](https://github.com/hermes-labs-ai/lintlang/blob/main/docs/integrations.md#hermes-agent)
