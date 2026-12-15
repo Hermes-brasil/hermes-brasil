@@ -21,6 +21,7 @@ hermes-brasil/
 ├── skills/          → Skills em português (formato SKILL.md)
 │   ├── anti-ai-slop/                       → Revisão editorial anti-slop (PT-BR + EN)
 │   ├── hermes-ops-producao/                → Ops de produção (update, gateway, health)
+│   ├── health-vietnam-referencia-clinica/  → Referência clínica e exames via Health Vietnam (skill de terceiro)
 │   ├── hermes-philosophy-podcast/          → Filosofia do Hermes (podcast Nous Research)
 │   ├── orquestracao-kanban-humano-agente/  → Kanban humanos + agentes (com pitfalls)
 │   ├── prospeccao-b2b-comercio-local/      → Prospecção B2B de comércio local
